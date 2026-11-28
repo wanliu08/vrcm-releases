@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.0.8",
-    "versionCode":  80,
-    "url":  "https://cdn.jsdelivr.net/gh/wanliu08/vrcm-releases@main/apk/vrcm-1.4.0.8.apk",
-    "notes":  "VRCpy 1.4.0.8\r\n· 会话保活：每 20 分钟自动续期登录，长时间不打开也不容易掉线\r\n· 回到前台时自动补一次续期，2 分钟内不重复请求\r\n· 邮箱验证码登录提示更清楚：有效期、没收到怎么办、注意垃圾邮件\r\n· 需要验证码时不再误报「登录状态已失效」\r\n· 网络异常不会误清登录状态，只有明确失效才退出\r\n"
+    "version":  "1.4.0.10",
+    "versionCode":  81,
+    "url":  "https://cdn.jsdelivr.net/gh/wanliu08/vrcm-releases@main/apk/vrcm-1.4.0.10.apk",
+    "notes":  "VRCpy 1.4.0.10\r\n\u00b7 \u767b\u5f55\u4f53\u9a8c\u91cd\u505a\uff1a\u9a8c\u8bc1\u7801\u9875\u9762\u663e\u793a\u5269\u4f59\u6709\u6548\u671f\uff0c\u652f\u6301\u4e00\u952e\u91cd\u65b0\u53d1\u9001\r\n\u00b7 \u9a8c\u8bc1\u7801\u53d1\u592a\u9891\u88ab VRChat \u9650\u6d41\u65f6\uff0c\u660e\u786e\u63d0\u793a\u300c\u521a\u53d1\u8fc7\uff0c\u8bf7\u7b49 X \u5206\u949f\u300d\uff0c\u767b\u5f55\u6309\u94ae\u540c\u6b65\u5012\u8ba1\u65f6\u9501\u4f4f\r\n\u00b7 \u8f93\u6ee1 6 \u4f4d\u81ea\u52a8\u63d0\u4ea4\uff0c\u5c11\u70b9\u4e00\u6b21\r\n\u00b7 \u9a8c\u8bc1\u7801\u9519\u8bef\u3001\u8fc7\u671f\u3001\u90ae\u7bb1\u51b7\u5374\u90fd\u6709\u5177\u4f53\u63d0\u793a\uff08\u90ae\u7bb1\u505a\u6253\u7801\u663e\u793a\uff09\r\n\u00b7 \u767b\u5f55\u51b7\u5374\u4f1a\u8bb0\u4f4f\uff0c\u91cd\u5f00 App \u4e5f\u4e0d\u4f1a\u91cd\u590d\u89e6\u53d1\u9650\u6d41\r\n"
 }
